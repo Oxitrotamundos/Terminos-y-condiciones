@@ -1,6 +1,6 @@
 5 de Enero del 2024
 
-Términos y Condiciones de Uso para "Midnight Hunters"
+Términos y Condiciones de Uso para "Midnight Hunters" y "Rack Up!"
 
 1. Aceptación de los Términos
 Al descargar y utilizar "Midnight Hunters", usted acepta estar sujeto a los siguientes términos y condiciones (Términos). Si no está de acuerdo con estos términos, por favor no use esta aplicación.
