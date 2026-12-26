@@ -2,7 +2,7 @@
 
 The English version is below.
 
-Última actualización: 25 de diciembre de 2026
+Última actualización: 26 de diciembre de 2026
 
 Rack Up! es un juego de Refrakta Studio. Esta política explica qué datos usa el juego en Android, para qué y qué puedes decidir.
 
@@ -20,7 +20,7 @@ Esta sección aplica a las versiones del juego que muestran el ranking.
 
 Aparecer es tu decisión. Al abrir una tienda nueva, el juego te avisa si va a salir en el ranking, y puedes apagarlo ahí mismo, en los términos. En el Espacio Económico Europeo, el Reino Unido y Suiza empieza apagado. Las tiendas que tenías de antes solo entran si tocas Participar en la tabla. No enviamos datos de tu tienda antes de que la abras con el ranking encendido o toques Participar.
 
-Mientras participes, enviamos cada semana con ganancia que termines en el juego y, si entraste con Participar, también tu mejor semana anterior: el nombre de tu tienda, el color de su toldo y la ganancia, las ventas y las prendas vendidas de cada día. Van con un identificador de la partida y con una cuenta anónima creada por Firebase. El detalle de cada día sirve para comprobar que el resultado es posible, y no lo guardamos. Guardamos el nombre, el color del toldo, tu número, la ganancia total, cuándo llegó y esos identificadores.
+Mientras participes, enviamos cada día con ganancia que termines en el juego y, si entraste con Participar, también los días que terminaste antes en esa misma semana: el nombre de tu tienda, el color de su toldo y la ganancia, las ventas y las prendas vendidas de cada día. Van con un identificador de la partida y con una cuenta anónima creada por Firebase. El detalle de cada día sirve para comprobar que el resultado es posible, y no lo guardamos. Guardamos el nombre, el color del toldo, tu número, la ganancia total de la semana, cuándo llegó y esos identificadores.
 
 Los demás jugadores ven el nombre de tu tienda, el color de su toldo, un número de cuatro cifras, tu ganancia y tu lugar. No uses tu nombre completo, tu teléfono ni tu correo como nombre de la tienda.
 
@@ -52,7 +52,7 @@ Firebase recibe datos técnicos, como la dirección IP, el modelo y la versión 
 
 - El ranking semanal es opcional. Puedes apagarlo al abrir tu tienda, y participar o dejar de hacerlo después, desde la tabla.
 - Donde la ley lo exige, el juego te pide permiso antes de usar anuncios personalizados y estadísticas. En otros países, ambos están activos desde el inicio.
-- Para volver a elegir, borra los datos de la app en los ajustes de Android. Esto también borra tu partida.
+- Si el juego te pidió permiso, puedes volver a elegir en Ajustes, en Anuncios y estadísticas. Si tu versión no tiene esa opción, borra los datos de la app en los ajustes de Android; esto también borra tu partida.
 - Puedes restablecer o eliminar el ID de publicidad en los ajustes de Google de tu teléfono.
 - La versión completa quita los anuncios.
 
@@ -70,7 +70,7 @@ Los datos viajan cifrados (HTTPS) entre tu dispositivo y estos servicios, y la b
 
 ## Conservación y eliminación
 
-Borramos la tabla de cada semana del ranking a más tardar a las ocho semanas. Tu número y tu registro se borran a más tardar ocho semanas después de la última semana que envíes, y cada reporte, a más tardar ocho semanas después de hacerse.
+Borramos la tabla de cada semana del ranking a más tardar a las ocho semanas. Tu número y tu registro se borran a más tardar ocho semanas después de la última vez que envíes un día, y cada reporte, a más tardar ocho semanas después de hacerse.
 
 Para salir del ranking antes, toca tu tienda en la tabla y elige Dejar de participar: borramos sus datos del ranking. Si ya no tienes el juego, escríbenos a rackup@refraktastudio.com con el nombre de la tienda y su número de cuatro cifras.
 
@@ -98,7 +98,7 @@ rackup@refraktastudio.com
 
 # Rack Up! Privacy Policy
 
-Last updated: December 25, 2026
+Last updated: December 26, 2026
 
 Rack Up! is a game by Refrakta Studio. This policy explains what data the game uses on Android, why, and what you can choose.
 
@@ -116,7 +116,7 @@ This section applies to versions of the game that show the ranking.
 
 Appearing is up to you. When you open a new store, the game tells you if it will appear in the ranking, and you can turn that off right there, in the terms. In the European Economic Area, the United Kingdom and Switzerland it starts off. Stores you already had only join if you tap Join on the table. We don't send your store's data before you open it with the ranking on or tap Join.
 
-While you take part, we send every week you finish in the game with a profit and, if you joined with Join, your best earlier week too: your store's name, its awning color, and each day's profit, sales and items sold. They go with an identifier for that saved game and an anonymous account created by Firebase. The daily detail is used to check that the result is possible, and we don't keep it. We keep the name, the awning color, your number, the total profit, when it arrived and those identifiers.
+While you take part, we send every day you finish in the game with a profit and, if you joined with Join, the days you finished earlier that same week too: your store's name, its awning color, and each day's profit, sales and items sold. They go with an identifier for that saved game and an anonymous account created by Firebase. The daily detail is used to check that the result is possible, and we don't keep it. We keep the name, the awning color, your number, your total profit for the week, when it arrived and those identifiers.
 
 Other players see your store's name, its awning color, a four-digit number, your profit and your place. Don't use your full name, phone number or email as your store's name.
 
@@ -148,7 +148,7 @@ Firebase receives technical data, such as your IP address, device model and syst
 
 - The weekly ranking is optional. You can turn it off when you open your store, and join or stop taking part later, from the table.
 - Where the law requires it, the game asks for permission before using personalized ads and statistics. In other countries, both are on from the start.
-- To choose again, clear the app's data in Android settings. This also deletes your saved game.
+- If the game asked for your permission, you can choose again in Settings, under Ads and statistics. If your version doesn't have that option, clear the app's data in Android settings; this also deletes your saved game.
 - You can reset or delete the advertising ID in your phone's Google settings.
 - The full version removes ads.
 
@@ -166,7 +166,7 @@ Data travels encrypted (HTTPS) between your device and these services, and Googl
 
 ## Retention and deletion
 
-We delete each week's ranking table within eight weeks. Your number and your record are deleted within eight weeks of the last week you send, and each report within eight weeks of being made.
+We delete each week's ranking table within eight weeks. Your number and your record are deleted within eight weeks of the last day you send, and each report within eight weeks of being made.
 
 To leave the ranking sooner, tap your store on the table and choose Stop taking part: we delete its ranking data. If you no longer have the game, write to rackup@refraktastudio.com with your store's name and its four-digit number.
 
